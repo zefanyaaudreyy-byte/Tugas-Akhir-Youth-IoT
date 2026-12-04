@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio | Zefanya Audrey Nibenia Warae</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="progress"></div>
+
+<header>
+  <nav class="wrap" aria-label="Navigasi utama">
+    <a href="#home" class="logo">Zefanya<span>.dev</span></a>
+    <ul class="links" id="links">
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#skill">Skill</a></li>
+      <li><a href="#proyek">Pengalaman</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+    <div style="display:flex;gap:8px">
+      <button class="icon-btn" id="theme" aria-label="Ganti tema">🌙</button>
+      <button class="icon-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+<!-- BERANDA -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Halo, saya Zefanya Audrey Nibenia Warae.</h1>
+      <div class="role" id="role" aria-live="polite"></div>
+      <p class="lead">Mahasiswa Teknik Elektro UPN Veteran Jakarta</p>
+      <div class="btns">
+        <a href="#proyek" class="btn primary">Lihat pengalaman</a>
+        <a href="#kontak" class="btn ghost">Hubungi saya</a>
+      </div>
+    </div>
+    <div class="id-scene">
+      <div class="id-card" id="idCard">
+        <div class="id-top"><span>KARTU IDENTITAS</span><span>2026</span></div>
+        <div class="avatar">
+    <img src="foto.jpeg" alt="Foto profil">
+</div>
+        <h3>Zefanya Audrey Nibenia Warae</h3>
+        <dl>
+          <div><dt>NIM</dt><dd>2510314027</dd></div>
+          <div><dt>Program studi</dt><dd>Teknik Elektro</dd></div>
+          <div><dt>Kampus</dt><dd>UPN Veteran Jakarta</dd></div>
+          <div><dt>Domisili</dt><dd>Jakarta, Indonesia</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TENTANG -->
+<section id="tentang">
+  <div class="wrap about">
+    <div class="rv">
+      <div class="sec-head"><h2>Tentang saya</h2></div>
+      <p>Saya mahasiswa Teknik Elektro semester 3 yang tertarik pada inovasi, perkembangan teknologi, dan problem-solving. Senang mempelajari hal baru, bekerja sama dalam tim, serta mengembangkan solusi kreatif dalam menghadapi tantangan.</p>
+    </div>
+    <div class="stats rv">
+      <div class="stat"><b data-count="1">0</b><span>Proyek selesai</span></div>
+      <div class="stat"><b data-count="2">0</b><span>Sertifikat</span></div>
+      <div class="stat"><b data-count="1">0</b><span>Tahun belajar</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILL -->
+<section id="skill">
+  <div class="wrap">
+    <div class="sec-head rv"><h2>Skill &amp; keahlian</h2><p>Pilih kategori untuk memfilter. Persentase menunjukkan tingkat kenyamanan saya saat ini.</p></div>
+    <div class="tabs rv" role="tablist">
+      <button class="tab on" data-f="all">Semua</button>
+      <button class="tab" data-f="web">Web</button>
+      <button class="tab" data-f="tools">Tools</button>
+      <button class="tab" data-f="soft">Soft skill</button>
+    </div>
+    <div class="skills" id="skills"></div>
+    <div class="chips rv">
+      <span>Responsive design</span><span>Git &amp; GitHub</span><span>REST API</span><span>Figma</span><span>Problem solving</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROYEK -->
+<section id="proyek">
+  <div class="wrap">
+    <div class="sec-head rv"><h2>Pengalaman</h2><p>Klik kartu untuk membaca detail pengalaman.</p></div>
+    <div class="projects" id="projects"></div>
+  </div>
+</section>
+
+<!-- KONTAK -->
+<section id="kontak">
+  <div class="wrap contact">
+    <div class="rv">
+      <div class="sec-head"><h2>Mari berkolaborasi</h2><p>Kirim pesan atau hubungi saya lewat media sosial di bawah ini.</p></div>
+      <ul>
+        <li><a href="mailto:zefanyaaudreyy@gmail.com">✉️ zefanyaaudreyy@gmail.com</a></li>
+        <li><a href="https://github.com/zefanyaaudrey" target="_blank" rel="noopener">💻 github.com/zefanyaaudrey</a></li>
+        <li><a href="www.linkedin.com/in/zefanyaaudrey" target="_blank" rel="noopener">🔗 linkedin.com/in/zefanyaaudrey</a></li>
+      </ul>
+    </div>
+    <form id="form" class="rv" novalidate>
+      <label>Nama<input id="fn" type="text" placeholder="Nama Anda"><span class="err"></span></label>
+      <label>Email<input id="fe" type="email" placeholder="Emailcontoh@gmail.com"><span class="err"></span></label>
+      <label>Pesan<textarea id="fm" rows="4" placeholder="Tulis pesan Anda"></textarea><span class="err"></span></label>
+      <button class="btn primary" type="submit">Kirim pesan</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="yr"></span> Zefanya Audrey Nibenia Warae. Dibuat dengan HTML, CSS, dan JavaScript.</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="modal-box">
+    <button class="icon-btn close" id="mClose" aria-label="Tutup">✕</button>
+    <h3 id="mTitle"></h3><p id="mDesc"></p><div id="mTags"></div>
+  </div>
+</div>
+<div id="toast" role="status"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
